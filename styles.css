@@ -1,0 +1,115 @@
+
+.container  {
+    display: flex;
+    flex-direction: row;
+    
+
+}
+
+.logo-box   {
+    
+   width: 400px;
+   height: 900px;
+   object-fit: cover;
+   margin: 0px;
+
+}
+.disc   {
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+    
+}
+.logo-box img {
+    width: 400px;
+    height: 900px;
+    object-fit: cover; 
+}
+
+.sign-up-box   {
+
+    display: flex;
+    font-size: 20px;
+    gap: 15px;
+    flex-direction: column;
+}
+
+.main-content   {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 55px;
+    background: #e0e0e0;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px #a3b1c6, -10px -10px 20px #ffffff;
+    box-shadow: inset 10px 10x 20px #a3b1c6, inset -10px -10px 20px #ffffff;
+    margin: 15px;
+    padding: 55px;
+    
+    
+
+}
+
+.btns {
+  display: flex;
+  margin: 20px;
+  width: 200px;
+}
+
+.create-acc {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  width: 100%;   /* makes button wide */
+  height: 50px;
+}
+
+.create-acc:hover {
+  background-color: #45a049;
+}
+
+.alr {
+  color: blue;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.alr:hover {
+  color: darkblue;
+}
+
+
+.main-content div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;               /* let them take equal width */
+  min-width: 200px;      /* so they don’t shrink too small */
+}
+
+.main-content label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.main-content input {
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.main-content input:focus {
+  border-color: #4CAF50;       /* green border on focus */
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.4);
+}
+
+.text   {
+    justify-content: flex-start;
+    margin: 10px;
+}
